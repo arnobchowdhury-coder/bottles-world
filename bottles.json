@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 20,
+    "weight": "15g",
+    "usageDuration": "Single-use",
+    "suitableFor": "Cold drinks only",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Aquafina_Bottle.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "color": "Transparent",
+    "price": 35,
+    "weight": "22g",
+    "usageDuration": "Single-use",
+    "suitableFor": "Cold drinks only",
+    "image": "https://www.coca-colaindia.com/content/dam/journey/in/en/brands/kinley/kinley-water.png"
+  },
+  {
+    "id": 3,
+    "brand": "Bisleri",
+    "capacity": "2L",
+    "material": "Plastic",
+    "color": "Green",
+    "price": 50,
+    "weight": "40g",
+    "usageDuration": "Single-use",
+    "suitableFor": "Cold drinks only",
+    "image": "https://www.bisleri.com/images/product/2L.png"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 1200,
+    "weight": "350g",
+    "usageDuration": "10 years",
+    "suitableFor": "Hot & Cold drinks",
+    "image": "https://images.hydroflask.com/is/image/hydroflask/32-oz-wide-mouth-black"
+  },
+  {
+    "id": 5,
+    "brand": "Nalgene",
+    "capacity": "1.5L",
+    "material": "Tritan Plastic",
+    "color": "Purple",
+    "price": 900,
+    "weight": "200g",
+    "usageDuration": "5 years",
+    "suitableFor": "Cold drinks (can handle warm water, not hot)",
+    "image": "https://nalgene.com/wp-content/uploads/2020/02/wm_tritan_32oz_purple.jpg"
+  }
+]
